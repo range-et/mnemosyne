@@ -221,13 +221,18 @@ body {
 }
 
 .status-line.warning {
-  background: var(--strata-warning-bg);
+  background: transparent;
   border-color: var(--strata-warning);
 }
 
 .status-line.error {
-  background: var(--strata-error-bg);
+  background: var(--strata-error);
   border-color: var(--strata-error);
+  color: var(--strata-on-error);
+}
+
+.status-line.error .atomos-notice__msg {
+  color: var(--strata-on-error);
 }
 
 /* ── Drawing field (views row) ──────────────────────────────────────────── */
@@ -611,7 +616,7 @@ body {
   padding-bottom: var(--space-2);
   margin-top: var(--space-2);
   border-top: 1px solid var(--strata-border);
-  background: var(--strata-surface);
+  background: var(--strata-layer-01);
 }
 
 .td-export-btn {
